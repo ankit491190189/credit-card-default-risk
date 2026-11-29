@@ -1,4 +1,4 @@
-# credit-card-default-risk
+# credit-card-default-risk (Part 1)
 
 # Credit Card Default Analysis (Python, pandas)
 
