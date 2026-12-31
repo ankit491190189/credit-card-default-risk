@@ -1,4 +1,4 @@
-# credit-card-default-risk (Part 1)
+# credit-card-default-risk (Part 1, 2)
 
 # Credit Card Default Analysis (Python, pandas)
 
@@ -24,6 +24,19 @@ Overall default rate: 22.1%.
 
 ## Limits
 This shows what goes with default, not what causes it. It is descriptive analysis, not a prediction model.
+
+## Part 2: Share of bill repaid
+For the 26,825 customers with a positive August bill, I compared the September payment with the August bill.
+
+| Share repaid | Customers | Default rate |
+|---|---|---|
+| Nothing | 2,220 | 52.5% |
+| Up to 10% | 12,696 | 21.3% |
+| 10-50% | 4,344 | 22.1% |
+| 50-100% | 4,808 | 16.1% |
+| Over 100% | 2,757 | 10.4% |
+
+Assumption: the September payment is treated as paying the August bill. The dataset does not state this.
 
 ## Still to come
 Utilisation, credit limit, age, education, marital status and a Tableau dashboard.
